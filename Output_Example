@@ -1,0 +1,76 @@
+Block mined!
+   Index: 1
+   Nonce: 21013
+   Hash : 0000c8af5a1ec721c8f3f85f06425695b1c8cf388d244653004a9140b4e6690e
+   Time : 0.3027s
+
+Block mined!
+   Index: 2
+   Nonce: 51487
+   Hash : 00007f0701d6349e48925a20383bf15bc81c7070db61d0a06f5537b72c1430ef
+   Time : 0.7198s
+
+========== BLOCKCHAIN ==========
+
+--- Block 0 ---
+Timestamp     : 1768255979.266879
+Previous Hash : 0
+Nonce         : 0
+Hash          : d450937a3f4ba1967321cf3407aac00a07719f736626c40b1efc153fbeeeb7f5
+Transactions  : []
+
+--- Block 1 ---
+Timestamp     : 1768255979.2669408
+Previous Hash : d450937a3f4ba1967321cf3407aac00a07719f736626c40b1efc153fbeeeb7f5
+Nonce         : 21013
+Hash          : 0000c8af5a1ec721c8f3f85f06425695b1c8cf388d244653004a9140b4e6690e
+Transactions  : [
+  {
+    "sender": "Alice",
+    "recipient": "Bob",
+    "amount": 10
+  },
+  {
+    "sender": "Bob",
+    "recipient": "Charlie",
+    "amount": 2.5
+  },
+  {
+    "sender": "SYSTEM",
+    "recipient": "Miner1",
+    "amount": 1.0
+  }
+]
+
+--- Block 2 ---
+Timestamp     : 1768255979.5697863
+Previous Hash : 0000c8af5a1ec721c8f3f85f06425695b1c8cf388d244653004a9140b4e6690e
+Nonce         : 51487
+Hash          : 00007f0701d6349e48925a20383bf15bc81c7070db61d0a06f5537b72c1430ef
+Transactions  : [
+  {
+    "sender": "Charlie",
+    "recipient": "Alice",
+    "amount": 1.2
+  },
+  {
+    "sender": "Alice",
+    "recipient": "Dave",
+    "amount": 0.8
+  },
+  {
+    "sender": "SYSTEM",
+    "recipient": "Miner1",
+    "amount": 1.0
+  }
+]
+
+================================
+
+Validation result (before tampering):
+Blockchain is valid.
+
+Tampering with the blockchain (editing a past transaction)...
+
+Validation result (after tampering):
+Invalid block hash at index 1
